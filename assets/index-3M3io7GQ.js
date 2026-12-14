@@ -644,7 +644,7 @@ EA app → **Burnout Paradise Remastered** → **...** → **Repair** puts the g
 title: Troubleshooting
 section: Playing With Mod Cars
 summary: Known problems, what causes them, and what to do - grouped, with a quick finder.
-updated: 2026-11-30
+updated: 2026-12-13
 public: true
 ---
 
@@ -655,7 +655,7 @@ public: true
 
 1. **Close the game** (if it won't close: **Ctrl + Shift + Esc** → Burnout Paradise → **End task**).
 2. **Look at the log** (see **Where the logs are**). It usually says what happened.
-3. **Tell Claude** what you were doing right before it happened, and send the log.
+3. **Ask for help** in **#mod-cars-help** on our [Discord](https://discord.gg/49hXwj5gVG): say what you were doing right before it happened, and attach the log.
 
 ## Find your problem
 
@@ -725,17 +725,17 @@ Check, in this order:
 
 ### The game sometimes crashes while you quit
 **Why:** a known crash in the game's own car-list code (\`0x02EBE695\`) while it unloads. Seen since 2026-10-11 on more than one PC.
-**What to do:** nothing - nothing is lost at that point. It's left alone by choice. If it ever happens **during** play, tell Claude.
+**What to do:** nothing - nothing is lost at that point. It's left alone by choice. If it ever happens **during** play, report it in **#bug-reports** on Discord.
 
 ### The game crashed while flicking through Sponsor Cars in the junkyard
 **Seen once** (2026-11-01): going past Walmart WTR and back to the "Steel Wheels" GT, the game crashed before the menu came back.
 **Why:** not confirmed. The crash recorder points at the game's own car-drawing code meeting a car that hadn't finished loading, maybe after a very fast switch. No other crash has hit this spot so far. It may be related to the one-off "Annihilator Street Rod Dev B" crash below, but that is not proven.
-**What to do:** just restart. Until we know more, try flicking through cars a little slower. If it happens again, tell Claude which two cars you were switching between and how fast.
+**What to do:** just restart. Until we know more, try flicking through cars a little slower. If it happens again, report it in **#bug-reports** on Discord with the two cars you were switching between and how fast.
 
 ### The game crashed going into the junkyard
 **Seen once** (2026-11-02): right after backing out of a Mod Cars list, the game crashed on the way into the junkyard.
 **Why:** it looks like a crash in the base game itself. It hasn't happened again, and players who don't use Mod Cars report the same crash. Nothing was changed.
-**What to do:** just restart. If it starts happening often, tell Claude which list was open and whether you had pressed back.
+**What to do:** just restart. If it starts happening often, report it in **#bug-reports** on Discord: which list was open and whether you had pressed back.
 
 ### The game crashes while loading your save
 **Why:** the save's car was a mod car that isn't installed any more.
@@ -743,7 +743,7 @@ Check, in this order:
 
 ### Picking "Annihilator Street Rod Dev B" crashed the game once
 **Seen once**, never again. It is not being investigated.
-**What to do:** just restart. If it happens again, tell Claude.
+**What to do:** just restart. If it happens again, report it in **#bug-reports** on Discord.
 
 ### The first start after changing mod files takes about a minute
 **Why:** a long load that looks frozen (seen after switching to the official loader files, and on most first launches since).
@@ -751,11 +751,11 @@ Check, in this order:
 
 ### The game stops responding about 30 seconds after starting
 **Why:** unknown. Happened twice on 2026-10-10, right after new banner pictures were installed; fine again after putting the old ones back.
-**What to do:** end it with Task Manager and start again. If it keeps happening, tell Claude what changed just before.
+**What to do:** end it with Task Manager and start again. If it keeps happening, report it in **#bug-reports** on Discord with what changed just before.
 
 ### The whole game froze (no error window)
 **Why:** a freeze is different from a crash (no error box, nothing responds). The one known cause, an early version of the F6 hotkey, is fixed.
-**What to do:** restart (the PC too if needed) and tell Claude what you were doing.
+**What to do:** restart (the PC too if needed) and report it in **#bug-reports** on Discord with what you were doing.
 
 ### The game crashed at the end of an online race (Walmart WTR)
 **Why:** unknown; happened once (2026-10-11). No mod file showed in the report.
@@ -878,7 +878,7 @@ The Manager's **Paint** tab is now called **Cosmetics**. (Older notes on this pa
 - Before removing a mod car or pack, **switch to a stock car** and let the game save.
 - Keep each list under 190 cars.
 - Don't delete \`GUIAPT\\BRNCARSELECTCATEGORY.BUNDLE\` (the Mod Cars menu needs it).
-- After a game update, Mod Cars checks the game itself. If the game freezes at start instead, close it, move \`mods\\mod-cars-tab.dll\` somewhere safe, and tell Claude.
+- After a game update, Mod Cars checks the game itself. If the game freezes at start instead, close it, move \`mods\\mod-cars-tab.dll\` somewhere safe, and report it in **#bug-reports** on Discord.
 
 ## Where the logs are
 
