@@ -1003,7 +1003,8 @@ Licence: **GPL-3.0**. The source code is available on request from the project o
 
 ## Credits
 
-- **Mod Cars Pack, menu and ModCarsKit:** TopGunMaster (main contributor) and Maul.
+- **Mod Cars Pack, menu and ModCarsKit:** TopGunMaster.
+- **Mod Cars Manager:** TopGunMaster and Maul.
 - **Mod loader:** Bo98. **Protection:** matty-ross (https://github.com/matty-ross/bpr-mods-repository).
 - **The cars:** Criterion Games, who built them and left them in the game files.
 `,"../content/20-packs-and-mods/02-legacy-car-pack.md":`---
