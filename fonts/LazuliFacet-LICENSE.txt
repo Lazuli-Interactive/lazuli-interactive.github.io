@@ -1,0 +1,31 @@
+LAZULI FACET FONT LICENSE
+
+Copyright (c) 2026 Lazuli Interactive. All rights reserved.
+
+"Lazuli Facet" (the font files, the letter designs and the name) is the
+property of Lazuli Interactive.
+
+You MAY:
+  - see and read the font where Lazuli Interactive uses it (our website,
+    apps, videos, banners and other material).
+  - share screenshots, videos or images of Lazuli Interactive material that
+    show the font.
+
+You may NOT, without written permission from Lazuli Interactive:
+  - copy, download, install or use the font files in your own projects,
+    designs, products or websites.
+  - share, upload, sell or give away the font files, alone or bundled with
+    anything else.
+  - change, convert, trace or rebuild the font or its letter designs, or make
+    a font based on them.
+  - use the font or the name "Lazuli Facet" in a way that suggests something
+    was made or approved by Lazuli Interactive.
+
+The copy of the font served by the Lazuli Interactive website is there only
+so the website can display it. Being able to download it does not give you
+any right to use it.
+
+To ask for permission, contact Lazuli Interactive:
+https://lazuli-interactive.github.io
+
+THE FONT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
