@@ -992,7 +992,13 @@ Every fix is in one place: [Fixes and Questions](/start-here/fixes-and-questions
 
 ## Source code
 
-Licence: **GPL-3.0**. The source code is available on request from the project owner.
+Mod Cars Manager, the Mod Cars menu and ModCarsKit are licensed under **GPL-3.0**. The source code isn't posted publicly, but anyone who has a copy can get it, free:
+
+1. Join our [Discord](https://discord.gg/49hXwj5gVG).
+2. Ask for **TopGunMaster** in **#mod-cars-help** and say you'd like the source code.
+3. Say which program and version you have, for example "Mod Cars Manager 2.1.6".
+
+You get the complete source code for that version. Burnout Paradise game files belong to Electronic Arts and aren't covered by this licence.
 
 
 ## Credits
@@ -5323,6 +5329,14 @@ It isn't a car at all. It's a **chrome ball**: one big ball and three small ones
 - **In the game's list** in January 2008, called "ChromeCar", filed next to the sponsor cars. Remastered doesn't have it.
 - **It's very bare:** four parts, no glass and no Junkyard picture.
 - **You can drive it.** It's in our **Dev Cars** pack, marked experimental, with the Hunter Cavalry's handling.
+
+### The scratches of a real car
+
+![Left: the Chrome Car's scratch picture, streaks of red, green and blue. Right: the same scratches on a chrome Hunter Thunder Custom, with the biggest scrape along the top of the windscreen](/screenshots/history-chrome-car-scratches.webp)
+
+*Made by Lazuli Interactive from the game's own files. The chrome shine is our imitation, and the wheels are left off.*
+
+Every car has a **scratch picture** that shows where its paint gets scraped. The Chrome Car has one too, but a ball can't use it. The marks fit the **Hunter Thunder Custom**: the biggest scrape runs right along the top of its windscreen. The marks aren't the same as the Thunder Custom's own, so our guess is that they're left over from an early version of it.
 
 ## Changed for Remastered
 
