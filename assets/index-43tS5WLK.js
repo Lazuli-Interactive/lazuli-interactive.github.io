@@ -5098,71 +5098,72 @@ Remastered's treasure map isn't just the 2009 one made bigger. It's a **redraw**
 `,"../content/35-game-history/03-menus-and-title-screens.md":`---
 title: Menus and Title Screens
 section: Game History
-summary: How the look of Burnout Paradise changed, from a title screen that says Burnout 5 to the postcards of Remastered.
-updated: 2026-12-15
+summary: Every title screen and menu style we've found, in date order, from Burnout 5 in 2006 to Remastered in 2018.
+updated: 2026-12-16
 public: true
 ---
 
 # Menus and Title Screens
 
-**In plain words:** before it was Burnout Paradise, the game was called **Burnout 5**, and it looked nothing like the one we play. Saved builds from before launch still hold their old title screens and menu art. Here they are, next to what came later.
+**In plain words:** before it was Burnout Paradise, the game was called **Burnout 5**, and it looked nothing like the one we play. Saved builds from before launch still hold their old title screens and menu art. This page goes through them by date, oldest first.
 
-> Burnout Paradise © Electronic Arts / Criterion Games. Pictures on this page are shown for documentation.
+> Burnout Paradise © Electronic Arts / Criterion Games. Pictures, videos and sounds on this page are shown for documentation.
 
-## Title screens
+## At a glance
 
-![Four title screens: a blue car with the words Burnout 5 in flames, a car driving out of fire with the word Burnout, the Ultimate Box postcard with a bike, and the Remastered postcard](/screenshots/menus-titles.webp)
+![Eight title screens in date order, from a blue car with the words Burnout 5 in flames to the Remastered postcard](/screenshots/menus-titles-timeline.webp)
 
-*Four of the title screens over twelve years.*
+*Every title screen we've found, oldest first. The game stores most of them in two pieces, joined here by us.*
 
-| When | What's on it |
-|---|---|
-| **November 2006** | A blue muscle car under a bridge, and **BURNOUT 5** in burning letters |
-| **February 2007** | A car bursting out of flames. The **5** is gone, but there's no **Paradise** yet |
-| **Late 2007** | A scraped black and white race car with "Criterion" on its side, **BURNOUT** in red and **PARADISE** on a green street sign (picture below) |
-| **January 2008** | The game's launch: the city against a bright sky, in blue and red. See it on [Reversion Remastered](/packs-and-mods/reversion-remastered) |
-| **February 2009** | The Ultimate Box: a postcard on a dark wall, with a bike for the new Bikes update |
-| **March 2018** | Remastered: the postcard again, now with one from Big Surf Island tucked in |
+| When | Title screen | Menus |
+|---|---|---|
+| **13 Nov 2006** | A blue muscle car and **BURNOUT 5** in burning letters | Shiny metal |
+| **22 Feb 2007** | A car bursting out of flames. The **5** is gone, but there's no **Paradise** yet | Paper forms and road signs |
+| **31 Aug 2007** | Not found | Text only: lots of dropped modes |
+| **Late 2007** | A scraped race car with "Criterion" on its side | An early intro and title-screen video |
+| **22 Jan 2008** (launch) | The city against a bright sky, in blue and red | Torn paper, tape and a city crest |
+| **Jul 2008** (1.3 Cagney) | A silver car on a dark wall | |
+| **Sep 2008** (1.4 Bikes) | The same wall, now with a motorbike | |
+| **Feb 2009** (1.7) | A postcard, with a bike and a car | |
+| **16 Mar 2018** (Remastered) | The postcard again, with one from Big Surf Island tucked in | Full-colour loading screen |
 
-![A scraped race car in black and white with Criterion written on its side, BURNOUT in red and PARADISE on a green street sign](/screenshots/menus-title-late-2007.webp)
+Dates before launch are the dates of the builds. Dates after launch are when that version came out.
 
-*A title screen from late 2007 (file TITLE_SCREEN02). We don't know the exact build. The two halves of the picture are joined by us, and the logo pieces are laid out underneath, not in their real position.*
-
-The postcard look came with an update after launch, and it never left.
-
-## From metal to paper
+### How the menu style changed
 
 ![Three columns of menu pieces: shiny blue bars and the red words Crash Nav; brown forms and road signs; the Paradise City crest, tape and torn paper](/screenshots/menus-style.webp)
 
 *Pieces of the menus at three points in time.*
 
-- **November 2006: shiny metal.** Dark blue glass bars and red metal letters, like the older Burnout games. The map menu had a name: **CRASH NAV**. The game's files still call it that today.
-- **February 2007: paperwork.** Brown forms from the **P.C.D.M.V.**, the Paradise City version of the American driving licence office, and icons shaped like road signs.
-- **The finished game: city souvenirs.** Torn paper, strips of tape, and a crest with the skyline on it.
+## November 2006: Burnout 5
 
-Your driver's licence is what's left of the paperwork idea.
+**Shiny metal.** Dark blue glass bars and red metal letters, like the older Burnout games. The map menu had a name: **CRASH NAV**. The game's files still call it that today.
 
-## Tickets for bad driving
+### Tickets for bad driving
 
 ![A Vehicle Offence List with ten tasks, and a car log book with offences stamped Done](/screenshots/menus-offences.webp)
 
-*The offence list, and the log book that replaced it three months later.*
+*Left: the offence list of November 2006. Right: the log book that replaced it by February 2007.*
 
-In these builds, each car seems to have its own **Vehicle Offence List**: ten jobs to do in that car, like 10 near misses, a 250 yard drift or 50 miles of driving. Finished ones are stamped **DONE**.
+Each car seems to have its own **Vehicle Offence List**: ten jobs to do in that car, like 10 near misses, a 250 yard drift or 50 miles of driving. In the February 2007 log book, finished ones are stamped **DONE**.
 
 It goes with the cut [Moving Violations](/game-history/lost-media#still-hidden-in-remastered) idea, where you moved up by breaking the law. Our guess is that **Burning Routes** took its place: they're also something to do in each car.
 
-## A logo for every area
+## February 2007: paperwork
+
+**Brown forms** from the **P.C.D.M.V.**, the Paradise City version of the American driving licence office, and icons shaped like road signs. Your driver's licence is what's left of the paperwork idea.
+
+### A logo for every area
 
 ![The area names in metal lettering, next to a sheet of small coloured logos, one for each area](/screenshots/menus-districts.webp)
 
-*The same areas, in 2006 and 2007.*
+*The same areas, in November 2006 and February 2007.*
 
-Most of the small areas of the city already had their final names in November 2006. Three months later each had its own little logo: an arrow through a heart for **Heartbreak Hills**, a snowflake for **Crystal Summit**, a chequered shield for **Motor City**.
+Most of the small areas of the city already had their final names in November 2006. By February 2007 each had its own little logo: an arrow through a heart for **Heartbreak Hills**, a snowflake for **Crystal Summit**, a chequered shield for **Motor City**.
 
 The logos never made it into the game, but their colours give something away. They group the areas into five, the same [five districts](/burnout-paradise-remastered/places-and-landmarks#districts-and-sub-districts) the final map has.
 
-## Things the map used to show
+### Things the map used to show
 
 ![Eight road-sign symbols: speed camera, blackspot, alloy wheels, signature takedown, rival, landmark, drive-thru and an All On sign](/screenshots/menus-map-symbols-2007.webp)
 
@@ -5170,17 +5171,35 @@ The logos never made it into the game, but their colours give something away. Th
 
 You can see what Criterion was planning from the map's own symbols:
 
-- **Speed cameras.** The offence list above has a job for them too: 150 mph past a camera.
+- **Speed cameras.** The November 2006 offence list has a job for them too: 150 mph past a camera.
 - **Blackspots.** Our guess is places where you were meant to cause big crashes.
 - **Alloy wheels.** The file calls it "Alloys Found", so our guess is that wheels were hidden around the city to collect.
 
 None of the three made it into the finished game.
 
-**The list of modes was different too.** Freeburn and Road Rage are on it, next to **Eliminator**, **Pursuit**, **Fugitive** and **Burning Home Run**. In that menu file only the names are left, with no pictures. Most of these names, plus the speed camera, blackspot and alloy signs, were still in the game's program on August 31, 2007.
+**The list of modes was different too.** Freeburn and Road Rage are on it, next to **Eliminator**, **Pursuit**, **Fugitive** and **Burning Home Run**. In that menu file only the names are left, with no pictures.
 
-## Modes and ideas still in the game in August 2007
+### Landmarks, before they were finished
 
-This comes from names and text inside the August 31, 2007 program, not from playing it. Nothing was run.
+![Twenty grey-blue photos of the unfinished city, from the lighthouse, dam and stadium to a trailer park and City Hall](/screenshots/menus-landmarks-2007.webp)
+
+*20 of the 44 landmark photos, with their 2007 names.*
+
+The February 2007 map menu had a photo of **44 landmarks**. They were taken inside the unfinished game, and a few still have the developers' test text on them. The lighthouse one even says "Event available! Press up to enter".
+
+### The old car select
+
+![34 cars seen from the side in a dark garage, each with its working name](/screenshots/menus-cars-2007.webp)
+
+*All 34 cars in the February 2007 car select.*
+
+The cars had working names that said what each one was, like **Gangster**, **Lowrider** and **B-Team Van**. Our guess is that **B1**, **B2** and **Revenge** mean cars inspired by the older Burnout games.
+
+The first one, **World Racer**, is the [police racer that never came out](/game-history/unused-cars#the-cop-oval-racer).
+
+## 31 August 2007: dropped modes and ideas
+
+Only the game's program is left from this build, so there are no menu pictures. This comes from names and text inside it, not from playing it.
 
 - **Pursuit:** you chase one rival car and take it down. It had its own scoring and win, lose and "car shut down" messages.
 - **Face Off:** single player. Our reading is that it was tied to your rank.
@@ -5193,11 +5212,19 @@ This comes from names and text inside the August 31, 2007 program, not from play
 
 Our January 2008 build has no trace of the ad hoc races, news ticker or this replay page. That build is a community rebuild, so it is a hint, not proof, that they were cut.
 
-## The 2007 videos
+Most of February's dropped mode names, plus the speed camera, blackspot and alloy signs, were still in there too.
 
-Two videos from the August 31, 2007 pack differ from the ones in Remastered. Their file date is Oct 11, 2007, but that date comes from the files and isn't proven.
+## Late 2007: the last versions before launch
 
-*Burnout Paradise © Electronic Arts / Criterion Games. Shown for documentation.*
+We don't know exactly which builds these three come from.
+
+### The title screen
+
+![A scraped race car in black and white with Criterion written on its side, BURNOUT in red and PARADISE on a green street sign](/screenshots/menus-title-late-2007.webp)
+
+*The logo pieces are laid out underneath by us, not in their real position.*
+
+A scraped black and white race car, with **BURNOUT** in red and **PARADISE** on a green street sign. It's the first title screen we've found with "Paradise" on it.
 
 ### The title-screen video
 
@@ -5206,6 +5233,8 @@ Two videos from the August 31, 2007 pack differ from the ones in Remastered. The
 *The whole title-screen video, with sound.*
 
 It plays if you wait at the title screen: 82.5 seconds of stunts, crashes and takedowns, with a BURNOUT PARADISE logo in the corner. It ends on a BURNOUT logo and "© 2007 Electronic Arts". It is a different video from January 2008's (66.9 seconds) and Remastered's (59.4 seconds). We don't know if it was also released as a public trailer.
+
+**Date:** around 10 October 2007, maybe earlier. burninrubber0's [Prerelease vs Final Videos](https://www.youtube.com/watch?v=qcIeca_rMAw) shows the same video next to the final one and labels it 2007-10-10. Our copy's file date is a day later. They say it was probably made before that.
 
 ### The intro video
 
@@ -5221,37 +5250,33 @@ It runs 107 seconds, with the same narration as Remastered but older pictures. T
 
 The permit is in the name "BURNOUT 5", issued 01.18.08. Remastered's says "BURNOUT" with the date left empty. January's intro couldn't be compared.
 
-## Landmarks, before they were finished
+**Date:** the same as the title-screen video, around 10 October 2007 or earlier. It's in burninrubber0's comparison too.
 
-![Twenty grey-blue photos of the unfinished city, from the lighthouse, dam and stadium to a trailer park and City Hall](/screenshots/menus-landmarks-2007.webp)
+## January 2008: launch
 
-*20 of the 44 landmark photos, with their 2007 names.*
-
-The February 2007 map menu had a photo of **44 landmarks**. They were taken inside the unfinished game, and a few still have the developers' test text on them. The lighthouse one even says "Event available! Press up to enter".
-
-## The old car select
-
-![34 cars seen from the side in a dark garage, each with its working name](/screenshots/menus-cars-2007.webp)
-
-*All 34 cars in the February 2007 car select.*
-
-The cars had working names that said what each one was, like **Gangster**, **Lowrider** and **B-Team Van**. Our guess is that **B1**, **B2** and **Revenge** mean cars inspired by the older Burnout games.
-
-The first one, **World Racer**, is the [police racer that never came out](/game-history/unused-cars#the-cop-oval-racer).
-
-## Loading screens
-
-![The same red car on two loading screens: dark and almost black and white in 2009, and in full colour in Remastered](/screenshots/menus-loading.webp)
-
-*One picture, two moods.*
-
-Remastered kept the car and the corner but took the dark filter off, so you can see the street behind it.
-
-## See the 2008 menus yourself
+The finished game's title screen is the city against a bright sky, in blue and red. The menus are **city souvenirs**: torn paper, strips of tape, and a crest with the skyline on it.
 
 **Reversion Remastered** puts the launch menus back into Remastered, and its page has before-and-after pictures of the [main menu](/packs-and-mods/reversion-remastered#main-menu).
 
-Sources: the menu files of the 13 November 2006 and 22 February 2007 builds, a late 2007 mix of menu files, update 1.7 and Remastered, read by us. We don't share or link to the old builds.
+## July 2008 to February 2009: a new one with each big update
+
+- **July 2008, Cagney (1.3):** the bright city is gone. A silver car sits on a dark wall, with paint splashes and a Ferris wheel behind it.
+- **September 2008, Bikes (1.4):** the same wall, with a motorbike in the car's place. Our copy is from August 2008, a few weeks before release.
+- **February 2009 (1.7):** the postcard arrives, with the bike still on it. The Ultimate Box on PC uses it too, and it's still there in 1.8. We haven't checked 1.6, from earlier that month, so it may have come slightly sooner.
+
+## March 2018: Remastered
+
+The postcard stayed, with a second one from Big Surf Island tucked in.
+
+![The same red car on two loading screens: dark and almost black and white in 2009, and in full colour in Remastered](/screenshots/menus-loading.webp)
+
+*The loading screen: one picture, two moods.*
+
+Remastered kept the car and the corner from the old loading screen but took the dark filter off, so you can see the street behind it. The dark one is the same in Cagney, Bikes, 1.7 and 1.8.
+
+## Sources
+
+The menu files of the 13 November 2006 and 22 February 2007 builds, the 31 August 2007 program, a late 2007 mix of menu files, two January 2008 builds, the Cagney, Bikes, 1.7 and 1.8 updates, and Remastered, all read by us. The date of the two 2007 videos comes from burninrubber0's [Prerelease vs Final Videos](https://www.youtube.com/watch?v=qcIeca_rMAw). We don't share or link to the old builds.
 
 ## See also
 
