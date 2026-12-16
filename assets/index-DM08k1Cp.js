@@ -5547,22 +5547,21 @@ People also say someone once found the car's files and EA asked them to take the
 
 ### A cut bike
 
-One event group in Remastered has a bike (\`PUSMBC01\`) that isn't in any version. It has no model, picture or name.
+One bike in Remastered's event data (\`PUSMBC01\`) isn't in any version. It has no model, picture or name.
+
+It has its own group of rivals, with the same cars as every other bike's group: six Firehawks, a GT Concept and a Hawker. The 1.9 update has no group for it, so it was added for Remastered, along with one for the normal Firehawk.
 
 **The theory: it was a police bike.** [Unconfirmed](#evidence-unconfirmed)
 
-![Three Firehawk wheels: the normal blue one, the spare one in black with a yellow rim, and a black one with red lines](/screenshots/history-firehawk-wheels.webp)
-
-*Firehawk wheels. Left: the normal one. Middle: the spare, which no bike uses. Right: one that did come out.*
-
 - **The letter C:** the normal Firehawks' ids start with \`PUSMB\`, so the extra "C" could stand for "cop". It does in the [Cop Oval Racer](#the-cop-oval-racer)'s id, \`PUSCI01\`.
-- **A spare wheel:** the Firehawk has a black wheel with a yellow rim that no bike uses. Its file number is in the same range as the police cars' paint, so it was made around the same time.
 - **A missing police vehicle:** if it was a police bike, it could be the third one cut from [Cops and Robbers](#the-cut-police-cars), which was planned with 36 and came out with 33.
 
 **What doesn't fit:**
 
-- **The wheel isn't marked as police,** and the wheel on the right, from a normal bike, was made around then too. The spare could just be a dropped colour.
-- **The id is only in Remastered,** nine years after the police cars came out. Their ids also start with \`PCC\`, not \`PUS\`.
+- **The id is only in Remastered,** nine years after the police cars came out.
+- **The id isn't a police one.** All 33 police cars' ids start with \`PCC\`, not \`PUS\`. The "C" could also mean "classic" or "custom".
+- **None of the 33 police cars are in the event data.** This bike is, like a normal one.
+- **Nothing in the game mentions a police bike.** We found no text, picture or paint for one.
 - **The store promised 36 "cars",** and the Racing WTR and the Citizen at least have PCPD names in the files. The bike has none.
 
 ## Duplicate pictures of normal cars
@@ -5668,7 +5667,11 @@ All in Remastered's \`GUIAPT\` folder, except the Beat the Team ones.
 | \`HUM_EX\` | The Hummer exhaust |
 | \`DIRTKING_ENG\`, \`DIRTKING_EX\` | Early Dust Storm sounds |
 | \`TruckRacingWheel_01\` | The Truck Racer's wheel |
-| \`0Bike_01_17_600B\` | A spare Firehawk wheel, black with a yellow rim. It may belong to [the cut bike](#a-cut-bike), which may have been a police bike. [Unconfirmed](#evidence-unconfirmed) |
+| \`0Bike_01_17_600B\` | A spare Firehawk wheel, black with a yellow rim. No bike uses it. Probably a dropped colour. [Likely](#evidence-likely) |
+
+![Three Firehawk wheels: the normal blue one, the spare one in black with a yellow rim, and a black one with red lines](/screenshots/history-firehawk-wheels.webp)
+
+*Firehawk wheels. Left: the normal one. Middle: the spare. Right: one that did come out.*
 
 Sources: our own reads of every version's files; the [Burnout Wiki](https://burnout.wiki/wiki/Beat_the_Team) on Beat the Team; Criterion's 2008 and 2009 blog, through the Wayback Machine.
 
