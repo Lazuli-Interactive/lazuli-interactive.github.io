@@ -992,13 +992,15 @@ Every fix is in one place: [Fixes and Questions](/start-here/fixes-and-questions
 
 ## Source code
 
-Mod Cars Manager, the Mod Cars menu and ModCarsKit are licensed under **GPL-3.0**. The source code isn't posted publicly, but anyone who has a copy can get it, free:
+**Licence:** Mod Cars Manager 2.1.6, Mod Cars Pack v1.5.1 and anything earlier are under **GPL-3.0**. Later versions are under **PolyForm Noncommercial 1.0.0**: use, share and change them for free, but don't sell them, and pass on the licence and credits.
+
+The source code isn't posted publicly, but anyone who has a copy of any version can get it, free:
 
 1. Join our [Discord](https://discord.gg/49hXwj5gVG).
 2. Ask for **TopGunMaster** in **#mod-cars-help** and say you'd like the source code.
 3. Say which program and version you have, for example "Mod Cars Manager 2.1.6".
 
-You get the complete source code for that version. Burnout Paradise game files belong to Electronic Arts and aren't covered by this licence.
+You get the complete source code for that version. Burnout Paradise game files belong to Electronic Arts and aren't covered by these licences.
 
 
 ## Credits
@@ -5175,7 +5177,7 @@ Sources: the menu files of the 13 November 2006 and 22 February 2007 builds, upd
 `,"../content/35-game-history/04-unused-cars.md":`---
 title: Unused and Cut Cars
 section: Game History
-summary: Every car Burnout Paradise hides or dropped - the four finished cars you can't pick, the cut police cars, the DLC that never came, Beat the Team, the Chrome Car, the sponsor cars and the game's spare pictures.
+summary: Every car Burnout Paradise hides or dropped - the four finished cars you can't pick, the cut police cars, the DLC that never came, Beat the Team, the Chrome Car, the Aston Martin, the sponsor cars and the game's spare pictures.
 updated: 2026-12-15
 public: true
 ---
@@ -5352,12 +5354,27 @@ Blu-ray Hawker · Target Uberschall 8 · Tilly's Custom · Yodobashi Custom
 
 Pictures, and what each is built from: [Meet the Mod Cars](/playing-with-mod-cars/meet-the-mod-cars#sponsor-cars).
 
-### Two new leftovers
+### The Aston Martin
 
-- **An Aston Martin.** Remastered's car list has an entry for one, with no model and no picture. It was added after 1.9. People say someone once found its files and EA asked them to take them down; that's unconfirmed.
-- **A cut bike.** One event group has a bike (\`PUSMBC01\`) that isn't in any version. Nothing else is known about it.
+Remastered's car list has an entry for a car called **\`P_EU_AstonMartin_01\`**. It's a real car maker's name, in a game where the car makers are made up.
+
+**There's no car behind it.** No model, no pictures and no Junkyard group. Every other car in Remastered's list has its files in EA's own list of what the game should contain. This one has none, so nothing is missing from your copy.
+
+**What we know:**
+
+- **It came late.** It isn't in update 1.9's car list. In Remastered's list it sits among the last Toy cars.
+- **It looks like a copy of the Carson GT Concept.** It has the same engine sounds and the same stats: Speed 6, Boost 8, Strength 6. Its maker is even set to Carson.
+- **Its wheel is borrowed** from the Krieger Uberschall 8's special finishes.
+
+**Where it may have come from (a theory, not proven):** Criterion's next racing game was **Need for Speed: Hot Pursuit** (2010), which uses a newer version of Paradise's file format. It has four Aston Martins: the DBS, DBS Volante, V12 Vantage and One-77. The [Burnout Wiki](https://burnout.wiki/wiki/Burnout_Paradise/Vehicles) also thinks the entry is left over from making that game. Nobody has shown proof, and nothing says which Aston Martin it was.
+
+People say someone once found the car's files and EA asked them to take them down. That's unconfirmed too.
 
 > ⚠️ **Our rule:** if the Aston Martin's files ever turn up, we won't share them.
+
+### A cut bike
+
+One event group in Remastered has a bike (\`PUSMBC01\`) that isn't in any version. Nothing else is known about it.
 
 ## Duplicate pictures of normal cars
 
