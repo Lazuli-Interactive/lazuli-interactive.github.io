@@ -4616,7 +4616,7 @@ Sources: our own reads of the stock Remastered traffic file, with the layout fro
 title: Builds and Updates
 section: Game History
 summary: The full story of Burnout Paradise from the first 2006 build to Remastered - every update and add-on, what each one brought, and all 94 known builds.
-updated: 2026-12-15
+updated: 2026-12-16
 public: true
 ---
 
@@ -4782,6 +4782,8 @@ Its files also hold **Beat the Team**, a pack where you raced the developers for
 
 ![Burning Ride icon](/screenshots/icons/remastered/event-burning-ride.png) ![Midnight Ride icon](/screenshots/icons/remastered/event-midnight-ride.png) Planned as **Davis** for August, then moved to September. It added **motorbikes** with their own licence and events, the **24-hour day and night cycle** and **weather**. All about them: [Bikes](/burnout-paradise-remastered/bikes).
 
+**The plan changed a lot.** When Criterion [first showed bikes](https://www.youtube.com/watch?v=inljSa3iuDU&t=2490s), on 19 April 2008, they were going to be part of a **paid** pack, out around the end of July, with no online racing at first. By 20 June they were riding them online in the studio, and in September the whole update came out free.
+
 ### 1.5: Trophies
 
 **Came out:** 25 September 2008, PS3 only.
@@ -4846,7 +4848,7 @@ Every car is on the [Car List](/burnout-paradise-remastered/car-list#legendary-c
 |---|---|
 | 28\xA0Apr\xA02008 | The island is coming in **Eastwood** |
 | 16\xA0May\xA02008 | Now it's part of **Davis** |
-| Jun 2008 | Back to **Eastwood**, in the autumn |
+| Jun 2008 | Back to **Eastwood**, in the autumn. Crash TV still calls it a free update |
 | 28\xA0Nov\xA02008 | It's a paid add-on called **Big Surf Island** |
 | 11\xA0Jun\xA02009 | It's out |
 
@@ -4924,7 +4926,7 @@ Sources: update dates from the [Burnout Wiki (Fandom)](https://burnout.fandom.co
 title: Map History
 section: Game History
 summary: How Paradise City's map changed from the first concept to Remastered, with every map we have found.
-updated: 2026-12-15
+updated: 2026-12-16
 public: true
 ---
 
@@ -4940,8 +4942,8 @@ public: true
 |---|---|
 | **Before Nov 2006** (concept) | A bigger city: an airport island east of downtown, farmland and an industrial area in the south |
 | **Nov 2006** | The real roads already match the final city, but some menu maps still show the old island |
-| **Feb 2007** | The final city shape, no island |
-| **Late 2007** | A satellite-style map with a tyre-track border, no island |
+| **Feb 2007** | Nearly the final city shape, no island, with a [speedway](#the-lost-speedway-2006-to-2007) in the north-east corner |
+| **Aug 2007** | A satellite-style map with a tyre-track border, no island |
 | **Jan 2008** (around release) | **Breaker Island**, an industrial island east of downtown, built and drivable, marked "work in progress" |
 | **Summer 2008 to 2009** (up to 1.8) | Breaker Island gone: mainland only |
 | **Jun 2009** (1.9) | **Big Surf Island** appears in the same spot, with one bridge |
@@ -4987,7 +4989,7 @@ Another DJ line mentions a secret civic works project "off the waterfront", the 
 
 *Nov 2006 build, sat-nav map (84 tiles stitched together). The actual roads already match the final city: open sea east of downtown.*
 
-So by November 2006 the real city was already the final shape. Only some menu pictures still showed the older, bigger plans.
+So by November 2006 the real city was already close to the final shape. Only some menu pictures still showed the older, bigger plans.
 
 ## February 2007: the final shape
 
@@ -4995,11 +4997,33 @@ So by November 2006 the real city was already the final shape. Only some menu pi
 
 *Feb 2007 build. The lake, mountains, downtown and harbour of the final city. No island.*
 
-## Late 2007: a satellite map
+## The lost speedway (2006 to 2007)
+
+![A 3D render of an oval race track inside a stadium with blue and orange seats, a screen pillar in the middle and roads all around it, by the sea.](/screenshots/map-history-speedway-2006.webp)
+
+*Our 3D render from the November 2006 game files.*
+
+The north-east corner of downtown, where the **Coastguard HQ** is today, used to be a **NASCAR-style speedway**. Criterion's own files call it "NASCAR". A loop of road ran around it, and by February 2007 the streets there included **Schell Way** and **Split Point**. The stadium and both streets are gone from the final game. You can spot the oval on the November 2006 sat-nav map above.
+
+**November 2006:** a finished-looking stadium, with blue and orange seats, a banked track, fences, big screens and a tall pillar in the middle.
+
+![A 3D render of a larger plain grey stadium with a giant flaming wheel over the entrance and a blimp tied above it.](/screenshots/map-history-speedway-2007.webp)
+
+*Our 3D render from the February 2007 game files. It's grey because most of it had no real textures yet.*
+
+**February 2007:** rebuilt as a bigger stadium, with flags, a **giant flaming wheel** over the entrance and a **blimp** tied above it. It was still being worked on.
+
+![The same spot from above three times: the stadium in November 2006, the new one in February 2007, and the Coastguard lighthouse on a smaller coast in January 2008.](/screenshots/map-history-speedway-top.webp)
+
+*The same spot from above. In the January 2008 picture, plain white ground means a texture our render couldn't load.*
+
+**By August 31, 2007** the stadium was gone. By January 2008 the coast was cut back too, so most of its land is now sea. We don't know why it was cut.
+
+## August 2007: a satellite map
 
 ![A satellite-style map of the city with a border of tyre tracks and no island east of downtown.](/screenshots/map-history-17-late-2007-satnav.jpg)
 
-*A 2007 build (exact build unknown), sat-nav map (file SATNAVMAP, 2048x2048). It sits between the flat coloured February map and the January 2008 pause map.*
+*August 31, 2007 build, sat-nav map (file SATNAVMAP, 2048x2048). It sits between the flat coloured February map and the January 2008 pause map.*
 
 It looks like a satellite photo with a border of tyre tracks. There is no Breaker Island on it.
 
@@ -5025,6 +5049,14 @@ It wasn't just a picture. Breaker Island was **really built and drivable**:
 ![A 3D render of the docks and the end of a bridge, with cranes and a ship.](/screenshots/map-history-13-breaker-docks.jpg)
 
 *Our 3D renders of Breaker Island, made from the January 2008 game files.*
+
+### Why it was cut
+
+Criterion explained it themselves in the [first Crash TV show](https://www.youtube.com/watch?v=yyB9masv6q4&t=3325s), in June 2008. They said they had "already thrown one away" at the start of the year, and joked that it fell into the sea. They didn't call it by name, but it fits Breaker Island in time and place.
+
+The reason: it was good, but too much like what Paradise City already had. So they started again, using what they had learned from how people really played. That became Big Surf Island, built around far more jumps.
+
+**The name** is on a sign on a crane on the island, spotted by burninrubber0 in [their video of the January 2008 build](https://www.youtube.com/watch?v=-s8ngXGgboE&t=1463s).
 
 ### What was probably unfinished (our guesses)
 
@@ -5056,6 +5088,8 @@ At least 9 city adverts in the January 2008 build are covered with "DLC TEST" an
 *The Cagney update (summer 2008), the Bikes prototype (August 2008) and updates 1.7 and 1.8 all use this same mainland-only map. The PC version from 2009 does too.*
 
 Breaker Island was gone by summer 2008, and its roads were removed from the traffic map.
+
+The new island was already being built by then. [Crash TV on 20 June 2008](https://www.youtube.com/watch?v=V_mGQMWBLuY&t=846s) filmed the world team at work on its country area, coast and big jumps. Fans could win competitions to have a hotel or another place on it named for them.
 
 ## 2009: Big Surf Island
 
@@ -5203,7 +5237,7 @@ Only the game's program is left from this build, so there are no menu pictures. 
 
 - **Pursuit:** you chase one rival car and take it down. It had its own scoring and win, lose and "car shut down" messages.
 - **Face Off:** single player. Our reading is that it was tied to your rank.
-- **Online Burning Home Run:** teams, with one runner at a time going through checkpoints. The runner is switched during the game.
+- **Online Burning Home Run:** teams, with one runner at a time going through checkpoints. The runner is switched during the game. It's still inside the finished PS3 game: in 2019 [Bo98 got it running](https://www.youtube.com/watch?v=X-uwdKc9NCQ) with a changed game program and private servers.
 - **Online Fugitive:** only a little code. Our reading is that it was barely started.
 - **Eliminator and Traffic Attack:** no mode of their own yet, only an info panel and camera shots. Eliminator's text said the last place racer is eliminated every 30 seconds.
 - **Ad hoc races:** online, a player could start a race on the spot, with no lobby event. The game picked a destination, showed the route and kept count of wins.
@@ -5604,7 +5638,7 @@ Sources: our own reads of every version's files; the [Burnout Wiki](https://burn
 title: Lost Media
 section: Game History
 summary: What is missing from Burnout Paradise's history - two updates, a disc and 42 builds - the clues they left, ideas that were never made, and how to help find more.
-updated: 2026-12-15
+updated: 2026-12-16
 public: true
 ---
 
@@ -5662,7 +5696,7 @@ In December 2009 Criterion [shared a list](https://www.engadget.com/2009-12-18-c
 
 - **More islands**, a whole series of them.
 - **The Moon**, with its own Freeburn challenges.
-- **Planes**, and it wasn't a joke.
+- **Planes**, and it wasn't a joke. Criterion [flew one live on camera](https://www.youtube.com/watch?v=Xzh_9bRTZ_A) on 19 April 2008, on a PS3: through billboards and out of the quarry. They asked fans to write in if they wanted it.
 - **Cars against bikes.**
 - **A time-travel idea.**
 - **An off-road island**, which became the Dust Storm car instead.
@@ -5693,6 +5727,23 @@ This one has buttons the final game doesn't: **change car** by holding RB and pr
 | **A PS3 beta from 12 December 2007** | It's on BetaArchive, for contributors only |
 | **Criterion's own forum, 2008 to 2009** | Saved on the Wayback Machine, but only page by page in a browser. Much of it is still unread |
 
+## Criterion's own shows
+
+In 2008 and 2009 Criterion made a podcast, **Crash FM**, and a video show, **Crash TV**. They showed unfinished work in them, so they're some of the best history there is. burninrubber0 saved these on YouTube:
+
+| Show | Date | Worth seeing for |
+|---|---|---|
+| [Crash FM 29](https://www.youtube.com/watch?v=inljSa3iuDU) | 19 Apr 2008 | The first look at bikes, night driving and planes |
+| [Crash FM 31](https://www.youtube.com/watch?v=NDMmQovvBJI) | 9 May 2008 | The PC version is announced |
+| [Crash TV 1](https://www.youtube.com/watch?v=yyB9masv6q4) | Jun 2008 | Why the [first island was cut](/game-history/map-history#why-it-was-cut) |
+| [Crash TV 2](https://www.youtube.com/watch?v=V_mGQMWBLuY) | 20 Jun 2008 | The new island being built |
+| [Crash TV 3](https://www.youtube.com/watch?v=ds3Xm1z_FJw) | 27 Jun 2008 | Day and night being made, with a clock on screen |
+| [Crash TV 4](https://www.youtube.com/watch?v=-SuF5mDLPZo) | 4 Jul 2008 | How the Hunter Olympus was made |
+| [Crash TV 5](https://www.youtube.com/watch?v=VaUYBVIiaDQ) | 11 Jul 2008 | How the bike riders were animated |
+| [Crash TV 29](https://www.youtube.com/watch?v=1Ts9v9wosTM) | 9 Apr 2009 | How the police cars got their colours |
+
+Part of Crash FM 32 and Crash TV 6 to 10 are there too.
+
 ## Where the next find could come from
 
 - **Old development kits.** Both drives above came from kits that were sold on or scrapped.
@@ -5709,7 +5760,7 @@ This one has buttons the final game doesn't: **change car** by holding RB and pr
 title: The Burnout Family
 section: Game History
 summary: Every Burnout game from 2001 to Remastered, the technology Paradise was built on, the games that used it next, and the fans rebuilding old Burnouts.
-updated: 2026-12-15
+updated: 2026-12-16
 public: true
 ---
 
@@ -5763,6 +5814,15 @@ Criterion kept building on Paradise's engine after 2008:
 - **Need for Speed: Most Wanted** (2012)
 
 Both are described as running on a heavily changed Burnout Paradise engine.
+
+## How Criterion tried out ideas
+
+At a 2016 developers' conference, Criterion's Pete Lake showed [short test films and small test games](https://www.youtube.com/watch?v=WU6HhiwPKOw) the studio made before building the real thing:
+
+- **Burnout 3:** a test called "Fuel Injection", and one on aggressive driving effects dated 2003.
+- **Burnout Revenge:** a car splitting in half.
+- **Need for Speed: Most Wanted** (2012): "Hawaii2D", a simple flat game for testing weapons.
+- **Need for Speed** (2015): a test version made in Unity.
 
 ## Fans rebuilding the games
 
