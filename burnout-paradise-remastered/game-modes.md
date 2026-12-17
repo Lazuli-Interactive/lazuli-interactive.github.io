@@ -1,4 +1,4 @@
-> Source: "Game Modes", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/burnout-paradise-remastered/game-modes (updated 2026-12-15)
+> Source: "Game Modes", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/burnout-paradise-remastered/game-modes (updated 2026-12-17)
 > Using this? Credit Lazuli Interactive with that link, and the sources named below. Rules: https://lazuli-interactive.github.io/start-here/credit-and-ai
 
 # Game Modes
@@ -95,13 +95,7 @@ Freeburn is the open city between events. It's where you:
 
 ## Things to find
 
-| City | Island | What | Paradise City | Big Surf Island |
-|:---:|:---:|---|---|---|
-| ![Blue jump marker](https://lazuli-interactive.github.io/screenshots/icons/remastered/find-jump.png) | ![Orange jump marker](https://lazuli-interactive.github.io/screenshots/icons/remastered/find-jump-island.png) | **Super Jumps** (Mega Jumps on the Island) | 50 | 15 |
-| ![Yellow smash gate](https://lazuli-interactive.github.io/screenshots/icons/remastered/find-gate.png) | ![Orange smash gate](https://lazuli-interactive.github.io/screenshots/icons/remastered/find-gate-island.png) | **Smash gates** (fences with a "Private Property" sign) | 400 | 75 |
-| ![Burnout billboard](https://lazuli-interactive.github.io/screenshots/icons/remastered/find-billboard.png) | ![Big Surf Island billboard](https://lazuli-interactive.github.io/screenshots/icons/remastered/find-billboard-island.png) | **Billboards** (Burnout signs to crash through) | 120 | 45 |
-
-Every one of them is marked on the map in [Places and Landmarks](https://lazuli-interactive.github.io/burnout-paradise-remastered/places-and-landmarks#things-to-find).
+Three kinds of things are hidden around the map: **Super Jumps**, **smash gates** and **billboards**. Every one is marked on the map in [Places and Landmarks](https://lazuli-interactive.github.io/burnout-paradise-remastered/places-and-landmarks#things-to-find).
 
 ### Super Jumps
 
@@ -144,15 +138,7 @@ Red **Burnout** signs, usually up high. Finding one is the easy part: working ou
 
 ### Drive-Thrus and Parking Garages
 
-**Drive-thrus** are shops you just drive through. Find one once and it shows on the map:
-
-| Icon | Drive-thru | What it does | Paradise City |
-|---|---|---|---|
-| ![Junkyard icon](https://lazuli-interactive.github.io/screenshots/icons/remastered/drive-junkyard.png) | **Junkyard** | Change car or bike | 5 |
-| ![Repair shop icon](https://lazuli-interactive.github.io/screenshots/icons/remastered/drive-repair-shop.png) | **Auto repair** | Fix your car | 11 |
-| ![Paint shop icon](https://lazuli-interactive.github.io/screenshots/icons/remastered/drive-paint-shop.png) | **Paint shop** | Change your colour | 5 |
-| ![Gas station icon](https://lazuli-interactive.github.io/screenshots/icons/remastered/drive-gas-station.png) | **Gas station** | Fill your boost | 14 |
-| ![Car park icon](https://lazuli-interactive.github.io/screenshots/icons/remastered/drive-car-park.png) | **Car parks** | Multi-storey garages with a yellow "P" sign: a way up to rooftop finds | 11 |
+**Drive-thrus** are shops you just drive through. Find one once and it shows on the map. What each one does, and where they are, is on [Places and Landmarks](https://lazuli-interactive.github.io/burnout-paradise-remastered/places-and-landmarks#drive-thrus-and-parking-garages).
 
 Sources: our own reads of the game's files, and the [Burnout Wiki (Fandom)](https://burnout.fandom.com).
 

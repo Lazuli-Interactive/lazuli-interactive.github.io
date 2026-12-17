@@ -1,4 +1,4 @@
-> Source: "Menus and Title Screens", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/game-history/menus-and-title-screens (updated 2026-12-16)
+> Source: "Menus and Title Screens", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/game-history/menus-and-title-screens (updated 2026-12-17)
 > Using this? Credit Lazuli Interactive with that link, and the sources named below. Rules: https://lazuli-interactive.github.io/start-here/credit-and-ai
 
 # Menus and Title Screens
@@ -95,7 +95,7 @@ The February 2007 map menu had a photo of **44 landmarks**. They were taken insi
 
 The cars had working names that said what each one was, like **Gangster**, **Lowrider** and **B-Team Van**. **B1**, **B2** and **Revenge** probably mean cars inspired by the older Burnout games. **[Likely]**
 
-The first one, **World Racer**, is the [police racer that never came out](https://lazuli-interactive.github.io/game-history/unused-cars#the-cop-oval-racer).
+The first picture says **World Racer**, but it shows the [police racer that never came out](https://lazuli-interactive.github.io/game-history/early-cars#the-cop-oval-racer). In Criterion's car lists, World Racer is the Racing WTR. What each name became is on [Early Cars](https://lazuli-interactive.github.io/game-history/early-cars#working-names).
 
 ## 31 August 2007: dropped modes and ideas
 

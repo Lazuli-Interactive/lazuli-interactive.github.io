@@ -1,4 +1,4 @@
-> Source: "Builds and Updates", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/game-history/builds-and-updates (updated 2026-12-16)
+> Source: "Builds and Updates", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/game-history/builds-and-updates (updated 2026-12-17)
 > Using this? Credit Lazuli Interactive with that link, and the sources named below. Rules: https://lazuli-interactive.github.io/start-here/credit-and-ai
 
 # Builds and Updates
@@ -54,8 +54,8 @@ Inside the studio the game was simply **Burnout 5**, or "B5". Most of these buil
 
 | When | What was going on |
 |---|---|
-| **Nov 2006** | The oldest saved build. The city's roads already match the final game. It has 55 vehicles, all still in Remastered, with working names like "Classic Muscle - Good Handling" |
-| **Feb 2007** | 75 vehicles. One is the [Cop Oval Racer](https://lazuli-interactive.github.io/game-history/unused-cars#the-cop-oval-racer), a police car that never came out. Hidden Palace notes an early progression system from around then, "Moving Violations", later replaced by licences. [Pieces of it are still in Remastered](https://lazuli-interactive.github.io/game-history/lost-media#still-hidden-in-remastered) |
+| **Nov 2006** | The oldest saved build. The city's roads already match the final game. It has 55 vehicles. All 55 ids are still in Remastered, but the police car was [a different car](https://lazuli-interactive.github.io/game-history/early-cars#the-first-police-car) then, later replaced by the Hunter Citizen. The cars still have [working names](https://lazuli-interactive.github.io/game-history/early-cars#working-names) |
+| **Feb 2007** | 75 vehicles. One is the [Cop Oval Racer](https://lazuli-interactive.github.io/game-history/early-cars#the-cop-oval-racer), a police car that never came out. Hidden Palace notes an early progression system from around then, "Moving Violations", later replaced by licences. [Pieces of it are still in Remastered](https://lazuli-interactive.github.io/game-history/lost-media#still-hidden-in-remastered) |
 | **Jul 2007** | One build was made for the E3 show |
 | **Aug to Oct 2007** | New PS3 builds every few days as the game was finished |
 | **31 Oct 2007** | The launch game is finished. The "Beta 5" copies from this day have the same game code as the shop version |
@@ -256,7 +256,7 @@ The Steam copy is **1.1.0.0**, even though its `version.txt` says 1.0.0.1. Cops 
 
 *Part of Remastered's title screen.*
 
-The base game and every add-on except **Time Savers**. It's the version [Mod Cars](https://lazuli-interactive.github.io/playing-with-mod-cars/install-mod-cars) is made for. What's new for players is on [About Remastered](https://lazuli-interactive.github.io/burnout-paradise-remastered/about-remastered). Inside its files:
+It's the version [Mod Cars](https://lazuli-interactive.github.io/playing-with-mod-cars/install-mod-cars) is made for. What's new for players is on [About Remastered](https://lazuli-interactive.github.io/burnout-paradise-remastered/about-remastered). Inside its files:
 
 - **Seven sponsor cars are gone**, and an **Aston Martin** leftover and a cut **bike** appeared. See [Unused and Cut Cars](https://lazuli-interactive.github.io/game-history/unused-cars#changed-for-remastered).
 - The PC program was built on 29 June 2018 and calls itself 1.0.0.0, like the first PC disc.

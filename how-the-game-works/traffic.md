@@ -1,4 +1,4 @@
-> Source: "Traffic", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/how-the-game-works/traffic (updated 2026-12-16)
+> Source: "Traffic", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/how-the-game-works/traffic (updated 2026-12-17)
 > Using this? Credit Lazuli Interactive with that link, and the sources named below. Rules: https://lazuli-interactive.github.io/start-here/credit-and-ai
 
 # Traffic
@@ -30,7 +30,11 @@ The names are ours. The game only has file names for them.
 
 *Working vehicles.*
 
+**One saloon was once the police car.** Our "Saloon" has the same body as [the first police car](https://lazuli-interactive.github.io/game-history/early-cars#the-first-police-car) from 2006. **[Confirmed]**
+
 **Two vans lost their sponsors.** Inside the files, the Fisheries van's model is still called a Gillette van, and the On Top van's just "sponsor van". Remastered probably painted over the 2008 adverts, as it did with [the sponsor cars](https://lazuli-interactive.github.io/game-history/unused-cars#the-sponsor-cars). **[Likely]**
+
+Other names on the traffic changed before the game came out: [Early Cars](https://lazuli-interactive.github.io/game-history/early-cars#early-traffic).
 
 ### Colours
 

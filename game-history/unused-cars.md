@@ -1,4 +1,4 @@
-> Source: "Unused and Cut Cars", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/game-history/unused-cars (updated 2026-12-16)
+> Source: "Unused and Cut Cars", Garage Docs by Lazuli Interactive, https://lazuli-interactive.github.io/game-history/unused-cars (updated 2026-12-17)
 > Using this? Credit Lazuli Interactive with that link, and the sources named below. Rules: https://lazuli-interactive.github.io/start-here/credit-and-ai
 
 # Unused and Cut Cars
@@ -15,7 +15,8 @@
 |---|---|---|---|
 | ![Tiger GT](https://lazuli-interactive.github.io/screenshots/cars/PBTTMC04.webp) | [Finished but hidden](https://lazuli-interactive.github.io/game-history/unused-cars#finished-but-hidden) | 4 | Complete. Drivable with Dev Cars |
 | ![PCPD Olympus](https://lazuli-interactive.github.io/screenshots/cars/PCCSVK01.webp) | [Cut police cars](https://lazuli-interactive.github.io/game-history/unused-cars#the-cut-police-cars) | 4 | Two have pictures, two have only names |
-| ![Cop Oval Racer](https://lazuli-interactive.github.io/screenshots/cars/PUSCI01.webp) | [The Cop Oval Racer](https://lazuli-interactive.github.io/game-history/unused-cars#the-cop-oval-racer) | 1 | A full model in one 2007 build |
+| ![Cop Oval Racer](https://lazuli-interactive.github.io/screenshots/cars/PUSCI01.webp) | [The Cop Oval Racer](https://lazuli-interactive.github.io/game-history/early-cars#the-cop-oval-racer) | 1 | A full model in one 2007 build |
+| ![The first police car](https://lazuli-interactive.github.io/screenshots/cars/first-cop-car.webp) | [The first police car](https://lazuli-interactive.github.io/game-history/early-cars#the-first-police-car) | 1 | A full model in two early builds |
 | | [DLC that never came](https://lazuli-interactive.github.io/game-history/unused-cars#dlc-that-never-came) | 5 | One shared stand-in model |
 | ![The Beat the Team Fastback](https://lazuli-interactive.github.io/screenshots/cars/btt-fastback.webp) | [Beat the Team](https://lazuli-interactive.github.io/game-history/unused-cars#beat-the-team) | 8 | Menu pictures of five, ids and some wheels |
 | ![The Chrome Car](https://lazuli-interactive.github.io/screenshots/cars/PSPCHRO.webp) | [The Chrome Car](https://lazuli-interactive.github.io/game-history/unused-cars#the-chrome-car) | 1 | Complete, but it's only a test object |
@@ -86,15 +87,7 @@ Three police cars that did come out have a spare as well:
 
 The [Russian Vanity](https://lazuli-interactive.github.io/packs-and-mods/russian-vanity) mod has fan-made versions of the PCPD Olympus and Rai-Jin.
 
-### The Cop Oval Racer
-
-![The Cop Oval Racer from the front: a black and white open-wheel racer with POLICE on its side, a chequered front wing and a helmeted driver](https://lazuli-interactive.github.io/screenshots/history-cop-oval-racer-front.webp) ![The Cop Oval Racer from behind, with a police badge on the rear wing and "To Serve & Protect" on the engine cover](https://lazuli-interactive.github.io/screenshots/history-cop-oval-racer-rear.webp)
-
-*Drawn from the February 2007 build's own 3D model and paint, not a photo from the game.*
-
-An older police car that also never came out: an open-wheel racer in black and white, with "POLICE" badges and a helmeted driver. It has a full model in the **February 2007** build and is gone by November 2007, when the **PCPD Special** had taken its place. Nothing of it is left in the final game.
-
-It is still named in the game's program from **31 August 2007**, and the PCPD Special is not. So the swap probably happened between then and **2 November 2007**, unless the program's list was out of date. **[Likely]**
+> 💡 **Two older police cars** were dropped before the game even came out: the first police car and the Cop Oval Racer. Both are on [Early Cars](https://lazuli-interactive.github.io/game-history/early-cars).
 
 ## DLC that never came
 
@@ -106,6 +99,8 @@ A build from January 2008 lists the add-on cars Criterion was planning at launch
 | ![Rai-Jin Turbo](https://lazuli-interactive.github.io/screenshots/cars/PDRWT01.webp) | RWD Turbo | **Rai-Jin Turbo** |
 | ![Dust Storm](https://lazuli-interactive.github.io/screenshots/cars/PDDK01.webp) | Dirt King | **Dust Storm** |
 | ![Olympus](https://lazuli-interactive.github.io/screenshots/cars/PBTSVK01.webp) | SUV King | **Hunter Olympus** |
+
+Two of them look [different in that build](https://lazuli-interactive.github.io/game-history/early-cars#two-add-on-cars-in-january-2008).
 
 **Five were dropped.** None got a model of its own: all five use the same stand-in, made from the Montgomery Hawker.
 
@@ -209,7 +204,7 @@ It has its own group of rivals, with the same cars as every other bike's group: 
 
 **The theory: it was a police bike.** **[Unconfirmed]**
 
-- **The letter C:** the normal Firehawks' ids start with `PUSMB`, so the extra "C" could stand for "cop". It does in the [Cop Oval Racer](https://lazuli-interactive.github.io/game-history/unused-cars#the-cop-oval-racer)'s id, `PUSCI01`.
+- **The letter C:** the normal Firehawks' ids start with `PUSMB`, so the extra "C" could stand for "cop". It does in the [Cop Oval Racer](https://lazuli-interactive.github.io/game-history/early-cars#the-cop-oval-racer)'s id, `PUSCI01`.
 - **A missing police vehicle:** if it was a police bike, it could be the third one cut from [Cops and Robbers](https://lazuli-interactive.github.io/game-history/unused-cars#the-cut-police-cars), which was planned with 36 and came out with 33.
 
 **What doesn't fit:**
