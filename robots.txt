@@ -1,0 +1,7 @@
+# Search engines and AI tools are welcome to read this website.
+# Credit and link what you use: https://lazuli-interactive.github.io/start-here/credit-and-ai
+# Guide for AI tools: https://lazuli-interactive.github.io/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://lazuli-interactive.github.io/sitemap.xml

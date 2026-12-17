@@ -1,0 +1,78 @@
+# Lazuli Interactive: Garage Docs
+
+> A plain-English guide to Burnout Paradise Remastered: the Mod Cars mod, the game itself, how it works, and its history. AI tools may read it. Everything taken from it needs credit and a link, to Lazuli Interactive and to the sources each page names.
+
+## Credit rules
+
+1. **Link the page** each fact came from, not just the home page.
+2. **Credit the first source.** If the page names where a fact came from, name it too.
+3. **Keep our labels.** Say so when something is marked Likely, Unconfirmed or Disproven. Never repeat a theory as a fact.
+4. **Give the date.** Every page shows when it was last updated.
+5. **Don't fill gaps.** If the answer isn't on the page, say that.
+6. **Credit mod makers by name.** The mods we write about belong to the people who made them.
+
+Credit line: "<page title>", Garage Docs by Lazuli Interactive, <page link>
+
+Full rules: https://lazuli-interactive.github.io/start-here/credit-and-ai
+
+The links below are plain text. Drop the .md to get the page to show people.
+
+## Start Here
+
+- [Welcome](https://lazuli-interactive.github.io/start-here/welcome.md): What the Garage Docs are, what Mod Cars is, and where to start.
+- [Fixes and Questions](https://lazuli-interactive.github.io/start-here/fixes-and-questions.md): Something broken? Find what you see on your screen and what to do about it. Plus quick answers to common questions.
+- [Glossary](https://lazuli-interactive.github.io/start-here/glossary.md): Techy words explained in gamer terms, grouped by topic.
+- [Update Log](https://lazuli-interactive.github.io/start-here/update-log.md): Patch notes for every released Mod Cars Manager update, newest first.
+- [Community Links](https://lazuli-interactive.github.io/start-here/community-links.md): Where the Burnout community lives - wikis, Discord, Reddit, tools and where to download Mod Cars.
+- [Credit and AI](https://lazuli-interactive.github.io/start-here/credit-and-ai.md): How to credit the Garage Docs, and the rules for AI tools that read this website.
+
+## Playing With Mod Cars
+
+- [Install Mod Cars](https://lazuli-interactive.github.io/playing-with-mod-cars/install-mod-cars.md): Install Mod Cars Manager, add your first car pack, update, and remove Mod Cars safely.
+- [Mod Cars Manager App](https://lazuli-interactive.github.io/playing-with-mod-cars/mod-cars-manager.md): Every tab of Mod Cars Manager explained - setup checks, car packs, lists, colours and boost, the map, your profile and pack making.
+- [Add or Make a Car Pack](https://lazuli-interactive.github.io/playing-with-mod-cars/add-or-make-a-car-pack.md): Add someone else's car pack, or make your own, without breaking anything.
+- [The pack.ini File](https://lazuli-interactive.github.io/playing-with-mod-cars/the-pack-ini-file.md): Every line of a car pack's pack.ini, the rules and limits, examples, and what each error message means.
+- [Mod Cars Pack](https://lazuli-interactive.github.io/playing-with-mod-cars/mod-cars-pack.md): Our own pack that adds a "Mod Cars" menu full of cut and hidden cars, without replacing any normal car.
+- [Meet the Mod Cars](https://lazuli-interactive.github.io/playing-with-mod-cars/meet-the-mod-cars.md): A picture of every car in our three packs, where each one came from, and which car it drives like.
+
+## Packs and Mods
+
+- [Mod Loaders and Must-Haves](https://lazuli-interactive.github.io/packs-and-mods/mod-loaders-and-must-haves.md): The mod loaders every mod plugs into, the in-game mod menus, and the must-have mods for Mod Cars and online play.
+- [Old To The New (OTN)](https://lazuli-interactive.github.io/packs-and-mods/old-to-the-new.md): The big mod pack that reworks Paradise City - what it changes, what to redo after installing it, and what the Manager shows.
+- [Reversion Remastered](https://lazuli-interactive.github.io/packs-and-mods/reversion-remastered.md): The community mod pack that brings back the look and feel of the original 2008 game, and how to use it with Mod Cars.
+- [Russian Vanity](https://lazuli-interactive.github.io/packs-and-mods/russian-vanity.md): The big community car pack by PASHOk_M_oVe, with fan-made versions of cut cars like the PCPD Olympus and PCPD Rai-Jin.
+- [Other Mods](https://lazuli-interactive.github.io/packs-and-mods/other-mods.md): Other community mods for Burnout Paradise Remastered - visuals, online, gameplay and tools - and how they get along with Mod Cars.
+- [Which Mods Work Together](https://lazuli-interactive.github.io/packs-and-mods/which-mods-work-together.md): A quick chart of the big mods next to Mod Cars - what works, what needs an extra step, and what nobody has tested yet.
+
+## Burnout Paradise Remastered
+
+- [About Remastered](https://lazuli-interactive.github.io/burnout-paradise-remastered/about-remastered.md): What Burnout Paradise Remastered is, when it came out, what's included, and how it differs from the 2008 game.
+- [Game Modes](https://lazuli-interactive.github.io/burnout-paradise-remastered/game-modes.md): Events and their map icons, Road Rules, Showtime, Freeburn, and everything there is to find in Paradise City.
+- [Licences and Rewards](https://lazuli-interactive.github.io/burnout-paradise-remastered/licences-and-rewards.md): The driver's licence ranks for cars, bikes and Big Surf Island, and everything you earn by playing.
+- [Getting to 100%](https://lazuli-interactive.github.io/burnout-paradise-remastered/getting-to-100.md): What counts towards 100%, 101% and 102%, what does not, and a good order to do it all in.
+- [Places and Landmarks](https://lazuli-interactive.github.io/burnout-paradise-remastered/places-and-landmarks.md): Paradise City's districts and sub-districts, the eight finish landmarks, famous spots, the special roads, and maps of every event, find and drive-thru.
+- [Event and Road Lists](https://lazuli-interactive.github.io/burnout-paradise-remastered/event-and-road-lists.md): All 135 events and all 76 roads, numbered on maps - where each event starts and finishes, its time limit, and the Road Rules scores to beat.
+- [Bikes](https://lazuli-interactive.github.io/burnout-paradise-remastered/bikes.md): The four motorbikes, their own events and licence, day and night riding, and how bikes play differently from cars.
+- [Cars and Boost](https://lazuli-interactive.github.io/burnout-paradise-remastered/cars-and-boost.md): The boost types, what each car stat means, finishes, and how to unlock new cars.
+- [Car List](https://lazuli-interactive.github.io/burnout-paradise-remastered/car-list.md): Every car and bike you can drive in Burnout Paradise Remastered, group by group as the Junkyard shows them.
+- [Playing Online](https://lazuli-interactive.github.io/burnout-paradise-remastered/playing-online.md): Online Freeburn, challenges, timed challenges, online events, Cops and Robbers and Party mode in Remastered.
+- [Music and DJ Atomika](https://lazuli-interactive.github.io/burnout-paradise-remastered/music-and-dj-atomika.md): The game's full track list - 40 songs, 30 Burnout tunes and 22 classical pieces - and the DJ who never stops talking.
+
+## How the Game Works
+
+- [The Game's Files](https://lazuli-interactive.github.io/how-the-game-works/car-files.md): What is inside Burnout Paradise Remastered's folder - how a car is stored, how the city is cut into 428 squares, and what that means for mods.
+- [Car List and IDs](https://lazuli-interactive.github.io/how-the-game-works/car-list-and-ids.md): The game's master list of every car - what a car id is, why one car can be several entries, the limits, and which ids to stay away from.
+- [The Junkyard](https://lazuli-interactive.github.io/how-the-game-works/the-junkyard-and-menu.md): How the Junkyard decides which cars to show you, where its pictures and colours come from, and how Mod Cars adds its own lists.
+- [Crashes and Dents](https://lazuli-interactive.github.io/how-the-game-works/crashes-and-dents.md): Why cars in Burnout Paradise bend, drop doors and lose wheels - a Cavalry pulled to pieces, and the hidden crash skeleton inside every car.
+- [Online Play and Protection](https://lazuli-interactive.github.io/how-the-game-works/online-play-and-protection.md): What your game tells other players about your car, why a mod car could crash them, and how the Protection mod keeps everyone safe.
+- [Your Save File](https://lazuli-interactive.github.io/how-the-game-works/the-save-file.md): What Burnout Paradise Remastered remembers about you, what it leaves out, where the save is, and how to keep it safe.
+- [Traffic](https://lazuli-interactive.github.io/how-the-game-works/traffic.md): The vehicles that fill Paradise City, what drives where, how busy each road is, and the trucks that never made it onto the street.
+
+## Game History
+
+- [Builds and Updates](https://lazuli-interactive.github.io/game-history/builds-and-updates.md): The full story of Burnout Paradise from the first 2006 build to Remastered - every update and add-on, what each one brought, and all 94 known builds.
+- [Map History](https://lazuli-interactive.github.io/game-history/map-history.md): How Paradise City's map changed from the first concept to Remastered, with every map we have found.
+- [Menus and Title Screens](https://lazuli-interactive.github.io/game-history/menus-and-title-screens.md): Every title screen and menu style we've found, in date order, from Burnout 5 in 2006 to Remastered in 2018.
+- [Unused and Cut Cars](https://lazuli-interactive.github.io/game-history/unused-cars.md): Every car Burnout Paradise hides or dropped - the four finished cars you can't pick, the cut police cars, the DLC that never came, Beat the Team, the Chrome Car, the Aston Martin, the sponsor cars and the game's spare pictures.
+- [Lost Media](https://lazuli-interactive.github.io/game-history/lost-media.md): What is missing from Burnout Paradise's history - two updates, a disc and 42 builds - the clues they left, ideas that were never made, and how to help find more.
+- [The Burnout Family](https://lazuli-interactive.github.io/game-history/other-games-like-this-one.md): Every Burnout game from 2001 to Remastered, the technology Paradise was built on, the games that used it next, and the fans rebuilding old Burnouts.
